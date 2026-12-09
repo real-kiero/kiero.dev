@@ -17,7 +17,6 @@ highlighting = { highlight_code = true, theme = "kanagawa-dragon" }
 [extra]
 github = "https://github.com/real-kiero"
 email = "contact@kiero.dev"
-bluesky = "https://bsky.app/profile/kiero.dev"
 
 [[extra.nav]]
 name = "Blog"
