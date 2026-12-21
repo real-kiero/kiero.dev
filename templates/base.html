@@ -32,7 +32,10 @@
     {% block content %}{% endblock content %}
   </main>
 
-  <footer>© {{ now() | date(format="%Y") }} {{ config.author }}</footer>
+  <footer>
+    <span>© {{ now() | date(format="%Y") }} {{ config.author }}</span>
+    <a href="{{ get_url(path='@/privacy.md') | safe }}">Privacy</a>
+  </footer>
 
   <script defer src="{{ get_url(path='js/copy-code.js', cachebust=true) | safe }}"></script>
   {% block scripts %}{% endblock scripts %}
